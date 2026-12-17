@@ -1,107 +1,141 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=800&lines=Hi,+I'm+Al-Hussein+Ali+Al-Haidari+👋;AI+Agent+Developer+%7C+Flutter+Architect+%7C+Backend+Engineer)](https://github.com/AlhusseinAliAlhaidari)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=800&lines=Hi,+I'm+Al-Hussein+Ali+Al-Haidari;Flutter+Architect+%7C+AI+Agent+Developer;Saudi+Compliance+Integrations+(Elm+%7C+Wasl+%7C+mada))](https://github.com/AlhusseinAliAlhaidari)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=AlhusseinAliAlhaidari&color=2196F3&style=flat-square&label=PROFILE+VIEWS)](https://github.com/AlhusseinAliAlhaidari)
+<p align="center">
+  <a href="README.ar.md"><img src="https://img.shields.io/badge/🇸🇦_العربية-Read_in_Arabic-2196F3?style=flat-square" alt="Read in Arabic"></a>
+</p>
 
-**Building scalable systems, clean architectures, and intelligent AI agents.**
+**Building scalable systems, clean architectures, and intelligent AI agents for the Saudi & GCC market.**
 
-🇾🇪 Yemen | 🎓 University of Science & Technology
-💡 Clean Code • SOLID • Design Patterns • Data Science
+Remote · UTC+3 | Working with Saudi & GCC teams | 🎓 UST (IT, 2026)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/alhusseinalhaidari)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=flat&logo=gmail)](mailto:alhusseinalhaidari@gmail.com)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Now-2196F3?style=flat)](https://alhussain-alhaidari.onrender.com)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/)
-[![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/alhussainAlhaidari)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Now-2196F3?style=flat)](https://alhussain-alhaidari.me)
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-Models-FFD21E?style=flat&logo=huggingface&logoColor=000)](https://huggingface.co/alhussainAlhaidari)
 
 ---
 
-## 🚀 About Me
+## 💼 Professional Experience
 
-- 🔭 Currently building **Ahjezli-Agent-Backend**, an AI-powered land transport management system.
-- 💻 Specializing in **Flutter, System Design, and Clean Architecture**.
-- 🤖 Deeply engaged in **Data Science** and building AI Agents using **Python, LangGraph, and Groq**.
-- 📱 Developing **offline-first** and highly scalable applications.
-- 🧠 Problem solver, system thinker, and passionate about seamlessly integrating AI into practical software solutions.
-- 💼 **Available for remote contracts worldwide** — AI Agents · Flutter · Python/PHP Backends
-- 🌐 **Portfolio:** https://alhussain-alhaidari.onrender.com
+### Lead Developer — Joun (Contract) | Astool Soft
+**2025 – 2027** | [Team Profile](https://www.astoolsoft.com/about) | [Platform](https://joun.sa/)
 
----
+Lead mobile developer for a Saudi ride-hailing platform, building both rider and captain apps alongside backend services. Delivered full production integrations with Saudi regulatory and payment gateways:
 
-## 💼 What I Build for Businesses
+- **TGA Wasl Integration:** Real-time fleet data streaming to the Transport General Authority's national compliance platform [[Wasl Docs]](https://elm.sa/ar/our-business/digital-products/Documents/En/wasl%20EN.pdf).
+- **Elm / Yakeen Verification:** AI-powered face verification + document authenticity checks against Saudi National Information Center records [[Yakeen Docs]](https://uapi.sa/UapiServiceProviders/SP014).
+- **mada Payments:** Full payment gateway integration for in-app transactions.
+- **Mora SMS Gateway:** OTP authentication and transactional notifications via licensed Saudi SMS provider [[Mora API]](https://home.mora-sa.com/mora-sms-api/).
+- Built real-time chat system between riders, captains, and admin panel.
+- Developed document management system for drivers, vehicles, and employees.
+- Collaborated with cross-functional team via GitHub; integrated with multiple external APIs.
 
-| Service | Business Value |
-|---------|---------------|
-| 🤖 Autonomous AI Agents (LangGraph) | Automate workflows · Cut operating costs |
-| ⚡ Python & PHP Backends | Scalable APIs your product grows on |
-| 📱 Flutter Apps (Clean Architecture) | iOS + Android · Works offline |
-| 🏗️ System Design & Architecture | Future-proof code teams can maintain |
-| 📊 Data Science & ML Pipelines | Turn raw data into business decisions |
+### Mobile Developer (Contributor) — Lost & Found App
+**2025 – Present** | [Google Play](https://play.google.com/store/apps/details?id=com.egad.mafqudati.yememapp)
+
+Contributing mobile developer for a published consumer app with **10,000+ downloads** and **220+ reviews**. Built core Flutter features and Laravel backend modules. Currently developing: user accounts/login, platform commission system, and mediated communication layer preventing direct contact between parties.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🤖 Live Demo: Ahjezli AI Agent
 
-### 🌐 Development & AI
+**Try it now → [ahjezli-frontend.vercel.app](https://ahjezli-frontend.vercel.app/#/welcome)**
 
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Data Science](https://img.shields.io/badge/Data_Science-FF6F00?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/AlhusseinAliAlhaidari)
-[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)](https://github.com/langchain-ai/langgraph)
-[![Groq](https://img.shields.io/badge/Groq-000000?style=for-the-badge&logo=openai&logoColor=white)](https://groq.com)
+A reusable, model-agnostic AI agent engine built from scratch with LangGraph + FastAPI + Groq. Applied to land transport booking as a reference implementation.
 
-### 🗄️ Database & Backend
+```mermaid
+graph LR
+    User[User Request] --> Router{Dynamic Model Router}
+    Router -->|Complex| Reasoning[Reasoning Model<br/>llama-3.3-70b]
+    Router -->|Simple| Fast[Fast Model<br/>llama-3.1-8b]
+    Reasoning --> Memory[(Async SQLite<br/>Persistent Memory)]
+    Fast --> Memory
+    Memory --> Tools[Tool Factory]
+    Tools --> Telegram[Telegram Bot]
+    Tools --> Webhook[Webhook API]
+    Memory -->|Context Overflow| Archive[Session Archive]
+```
 
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
-[![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org)
-[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
-[![MySQL](https://img.shields.io/badge/MySQL-F29111?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
+**Key Architecture Decisions:**
+- Zero hardcoded strings — all responses dynamically generated by AI based on context.
+- Self-healing context: automatic detection of context overflow with session archival.
+- Async SQLite with WAL mode for high-concurrency persistent memory.
+- Telegram heartbeat mechanism keeps UX responsive during long-running tool executions.
+- One-click deployment script (`run_auto.py`): Ngrok + webhook update + Uvicorn startup.
 
-### 📐 Architecture & Concepts
-
-`Clean Architecture` `SOLID Principles` `Repository Pattern` `Use Cases` `MVC / MVVM` `Domain-Driven Design`
+[View Source Code →](https://github.com/AlhusseinAliAlhaidari/Ahjezli-Agent-Backend)
 
 ---
 
 ## 📌 Featured Projects
 
-| 🤖 AI & Scalable Systems | 💼 Business Solutions |
-|--------------------------|----------------------|
-| **Ahjezli-Agent-Backend** — AI-powered land transport management system built with Python and advanced AI agents. | **Accounting System** — Clean Architecture, User Management, Smart Reporting. |
-| **Offline AI Accounting Assistant** — Flutter app with embedded custom-trained AI. No internet required. | **Smart Restaurant System** — QR Code Ordering, Internal Network, Invoice Printing. |
-| **AI Document Assistant** — LangGraph-powered tool to answer complex queries from documents. | **Travel Booking Platform** — Complex relationship validation, family reservations. |
+| Project | Role | Tech | Status | Link |
+|---------|------|------|--------|------|
+| **Joun** | Lead Mobile Dev | Flutter · Laravel · Elm · Wasl · mada | Production (Pre-Launch) | [Play Store](https://play.google.com/store/apps/details?id=sa.joun.male.user) · [Website](https://joun.sa/) |
+| **Ahjezli Agent** | Creator | Python · LangGraph · Groq · FastAPI | Live Demo | [Try Now](https://ahjezli-frontend.vercel.app/#/welcome) |
+| **Lost & Found** | Mobile Dev (Contributor) | Flutter · Laravel | 10K+ Downloads | [Play Store](https://play.google.com/store/apps/details?id=com.egad.mafqudati.yememapp) |
+| **Aafiya OS** | Full-Stack | JS · Firebase · PWA | Live Preview | [Demo](https://aafiya-os.vercel.app) |
+| **Abjad Kids** | Mobile Dev | Flutter · Dart · Hive | Live Preview | [Demo](https://abjad-kids.vercel.app/) |
+| **Account App** | Full-Stack | Flutter · Offline-First | Live Preview | [Demo](https://account-test-web.vercel.app) |
+| **Daily Expenses** | Full-Stack | Flutter · Laravel | Completed | Private |
+| **Accounting System** | Full-Stack | Clean Architecture · PHP · MySQL | Completed | Private |
 
 ---
 
-## 📊 GitHub Analytics
+## 🛠️ Tech Stack
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AlhusseinAliAlhaidari&theme=radical&column=7&margin-w=15&margin-h=15&no-frame=true&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
+### Languages & Frameworks
+`Dart` `Flutter` `Python` `FastAPI` `PHP` `Laravel` `TypeScript` `JavaScript`
 
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=AlhusseinAliAlhaidari&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=2196F3&icon_color=2196F3" height="165"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AlhusseinAliAlhaidari&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=2196F3" height="165"/>
-</p>
+### AI & ML
+`LangGraph` `Groq` `RAG` `Computer Vision` `OpenCV` `Prompt Engineering` `AI Agents`
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AlhusseinAliAlhaidari&theme=radical&hide_border=true&background=0D1117&ring=2196F3&fire=2196F3&currStreakLabel=2196F3)](https://github.com/AlhusseinAliAlhaidari)
+### Databases & Backend
+`PostgreSQL` `SQLite` `Supabase` `MySQL` `REST APIs` `Webhooks` `Async Processing`
+
+### Saudi Compliance Gateways
+`Elm / Yakeen` `TGA Wasl` `mada` `Mora SMS` `OTP Gateways`
+
+### Architecture
+`Clean Architecture` `SOLID` `Repository Pattern` `Use Cases` `MVC / MVVM` `Domain-Driven Design` `Offline-First`
+
+### DevOps & Tools
+`Docker` `Firebase` `AWS` `Git` `GitHub` `Ngrok` `Cloudflare`
 
 ---
 
-## ⏱️ WakaTime Analytics
+## 🎓 Education & Certifications
+
+**Bachelor of Information Technology** — University of Science & Technology, Taiz · 2026
+**3rd Place — First Level**, College of Computer Science & IT · 2022–2023
+
+**CS50x: Introduction to Computer Science** — Harvard University · 2026
+10 problem sets + final project · C, Python, SQL, Algorithms, Data Structures
+[Verify Certificate →](https://cs50.harvard.edu/certificates/8c4e2e0f-d751-4a59-a5a1-985cac2fcee6)
+
+**Web Development Fundamentals** — IBM SkillsBuild · July 2026
+[Verify Badge →](https://www.credly.com/badges/629c84cb-19fe-4430-a7dc-3e92e7400674/public_url)
+
+---
+
+## ⏱️ Coding Activity
 
 [![WakaTime Activity](https://wakatime.com/share/@AlhusseinAlhaidari/8d5e6cad-75ee-4bce-a15c-7f5886322364.svg)](https://wakatime.com/@AlhusseinAlhaidari)
+
 [![WakaTime Languages](https://wakatime.com/share/@AlhusseinAlhaidari/2d93d6ea-ccc8-4a41-857d-0de1575ae796.svg)](https://wakatime.com/@AlhusseinAlhaidari)
 
 ---
 
-## 📬 Hire Me — Open for Remote Work
+## 📬 Get In Touch
 
-> 💬 **Looking for a developer who delivers clean, scalable, AI-powered software?**
+> Looking for a developer who ships production apps with Saudi compliance integrations and AI agents?
 
-- 🌐 **Portfolio:** https://alhussain-alhaidari.onrender.com
 - 📧 **Email:** alhusseinalhaidari@gmail.com
-- 💼 **LinkedIn:** https://www.linkedin.com/in/alhusseinalhaidari
-- 📍 **Location:** Yemen · Available Remote Worldwide
+- 💼 **LinkedIn:** [linkedin.com/in/alhusseinalhaidari](https://www.linkedin.com/in/alhusseinalhaidari)
+- 🌐 **Portfolio:** [alhussain-alhaidari.me](https://alhussain-alhaidari.me)
+- 🤗 **Hugging Face:** [alhussainAlhaidari](https://huggingface.co/alhussainAlhaidari)
+
+**Available for:** Full-time · Remote Contracts · Freelance · GCC Time Zones (UTC+3)
 
 ---
 
